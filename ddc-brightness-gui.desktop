@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=DDC Display Brightness
+Comment=Adjust brightness of external displays using DDC
+Exec=python3 /home/princewill/Code/Personal/ddc-gui/ddc_brightness_gui.py
+Icon=/home/princewill/Code/Personal/ddc-gui/logo.png
+Terminal=false
+Categories=Settings;HardwareSettings;System;
+Keywords=display;brightness;monitor;ddc;external;
+StartupNotify=true
+StartupWMClass=ddc-brightness-gui
+

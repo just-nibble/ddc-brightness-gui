@@ -1,0 +1,108 @@
+/* DDC Brightness GUI - Modern GTK4 Styling */
+
+/* Main window styling */
+window {
+    background-color: @window_bg_color;
+}
+
+/* Title styling */
+.title-1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: @accent_color;
+}
+
+/* Heading styling for display names */
+.heading {
+    font-size: 16px;
+    font-weight: 600;
+    color: @window_fg_color;
+}
+
+/* Dim label styling */
+.dim-label {
+    color: @insensitive_fg_color;
+    font-size: 14px;
+}
+
+/* Button styling */
+button {
+    border-radius: 6px;
+    padding: 8px 16px;
+    background-color: @accent_color;
+    color: @accent_fg_color;
+    border: none;
+}
+
+button:hover {
+    background-color: @accent_color_light;
+}
+
+button:active {
+    background-color: @accent_color_dark;
+}
+
+/* Scale (slider) styling */
+scale {
+    background-color: @accent_color;
+    border-radius: 3px;
+}
+
+scale slider {
+    background-color: @accent_color;
+    border-radius: 50%;
+    min-width: 16px;
+    min-height: 16px;
+}
+
+scale trough {
+    background-color: @insensitive_bg_color;
+    border-radius: 3px;
+    min-height: 6px;
+}
+
+scale highlight {
+    background-color: @accent_color;
+    border-radius: 3px;
+}
+
+/* Box spacing and margins */
+box {
+    background-color: transparent;
+}
+
+/* Custom styling for brightness sliders */
+.brightness-slider {
+    background-color: @card_bg_color;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid @borders_color;
+}
+
+/* Status message styling */
+.status-message {
+    background-color: @info_bg_color;
+    color: @info_fg_color;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border-left: 4px solid @info_color;
+}
+
+/* Error message styling */
+.error-message {
+    background-color: @error_bg_color;
+    color: @error_fg_color;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border-left: 4px solid @error_color;
+}
+
+/* Success message styling */
+.success-message {
+    background-color: @success_bg_color;
+    color: @success_fg_color;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border-left: 4px solid @success_color;
+}

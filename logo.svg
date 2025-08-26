@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="#4a90e2" stroke="#2c5aa0" stroke-width="2"/>
+  
+  <!-- Monitor/Display outline -->
+  <rect x="32" y="40" width="64" height="40" rx="4" fill="none" stroke="white" stroke-width="3"/>
+  
+  <!-- Monitor stand -->
+  <rect x="58" y="80" width="12" height="8" fill="white"/>
+  <rect x="54" y="88" width="20" height="4" fill="white"/>
+  
+  <!-- Brightness rays/sun symbol -->
+  <g transform="translate(64, 64)">
+    <!-- Center circle -->
+    <circle cx="0" cy="0" r="8" fill="white"/>
+    
+    <!-- Rays -->
+    <g stroke="white" stroke-width="2" stroke-linecap="round">
+      <!-- Horizontal rays -->
+      <line x1="-20" y1="0" x2="-12" y2="0"/>
+      <line x1="12" y1="0" x2="20" y2="0"/>
+      
+      <!-- Vertical rays -->
+      <line x1="0" y1="-20" x2="0" y2="-12"/>
+      <line x1="0" y1="12" x2="0" y2="20"/>
+      
+      <!-- Diagonal rays -->
+      <line x1="-14" y1="-14" x2="-8" y2="-8"/>
+      <line x1="8" y1="-8" x2="14" y2="-14"/>
+      <line x1="8" y1="8" x2="14" y2="14"/>
+      <line x1="-14" y1="14" x2="-8" y2="8"/>
+    </g>
+  </g>
+  
+  <!-- Small brightness indicator dots -->
+  <g fill="white">
+    <circle cx="48" cy="56" r="2" opacity="0.7"/>
+    <circle cx="56" cy="56" r="2" opacity="0.9"/>
+    <circle cx="64" cy="56" r="2" opacity="1.0"/>
+    <circle cx="72" cy="56" r="2" opacity="0.9"/>
+    <circle cx="80" cy="56" r="2" opacity="0.7"/>
+  </g>
+</svg>
